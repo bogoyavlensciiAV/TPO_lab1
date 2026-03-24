@@ -9,8 +9,10 @@ public class App
     public static void main( String[] args )
     {
         FibonacciHeap heap = new FibonacciHeap();
-        heap.insert(Integer.MAX_VALUE);
-        heap.insert(Integer.MAX_VALUE);
+        heap.insert(1);
+        heap.insert(2);
+        heap.insert(3);
+        heap.insert(4);
         heap.removeMin();
 
         List<String> log = heap.getLog();
