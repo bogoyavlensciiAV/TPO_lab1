@@ -1,0 +1,44 @@
+@startuml
+class org.example.domain.Bay {
+- WaveField field
+}
+
+class org.example.domain.Wave {
+- double amplitude
+- double alpha
+- double k
+- double omega
+}
+
+class org.example.domain.Engine {
+- double power
+}
+
+class org.example.domain.Boat {
+- Engine engine
+- Stabilizer stabilizer
+- Trajectory trajectory
+- EventLog log
+}
+
+class org.example.domain.Trajectory {
+}
+class org.example.domain.Crowd {
+- boolean amazed
+}
+
+class org.example.domain.WaveField {
+- List<Wave> waves
+}
+
+class org.example.domain.Wake {
+}
+class org.example.domain.EventLog {
+- List<String> events
+}
+
+class org.example.domain.Stabilizer {
+- boolean lowered
+}
+
+@enduml
